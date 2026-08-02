@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Safe Area Padding for mobile */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Custom background themes for Agriculture and Crops context */
+.bg-agri-main {
+  background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.8), rgba(240, 253, 244, 0.65)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=1500');
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+}
+
+.bg-agri-landing {
+  background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.7), rgba(220, 252, 231, 0.6)), url('https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&q=80&w=2000');
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+}
+
+.bg-agri-sidebar {
+  background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.85), rgba(220, 252, 231, 0.75)), url('https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&q=80&w=600');
+  background-size: cover;
+  background-position: center;
+}
+

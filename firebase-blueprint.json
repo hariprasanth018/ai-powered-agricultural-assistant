@@ -1,0 +1,82 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Farmer profile information",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "displayName": { "type": "string" },
+        "location": { "type": "object" },
+        "preferredLanguage": { "type": "string", "enum": ["en", "hi", "ta", "te", "kn", "ml"] },
+        "farmSize": { "type": "number" },
+        "cropsGrown": { "type": "array", "items": { "type": "string" } },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName"]
+    },
+    "SoilRecord": {
+      "title": "Soil Record",
+      "description": "Historical soil health tests",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "date": { "type": "string", "format": "date-time" },
+        "ph": { "type": "number" },
+        "nitrogen": { "type": "number" },
+        "phosphorus": { "type": "number" },
+        "potassium": { "type": "number" },
+        "healthScore": { "type": "number" },
+        "recommendations": { "type": "string" }
+      },
+      "required": ["userId", "date"]
+    },
+    "PestDetection": {
+      "title": "Pest Detection",
+      "description": "AI pest and disease scan results",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "diseaseName": { "type": "string" },
+        "severity": { "type": "string" },
+        "treatment": { "type": "string" },
+        "date": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "imageUrl", "date"]
+    },
+    "ForumPost": {
+      "title": "Forum Post",
+      "description": "Community questions and tips",
+      "type": "object",
+      "properties": {
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "votes": { "type": "number" },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["authorId", "title", "content"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Primary user profile"
+    },
+    "/soilRecords/{recordId}": {
+      "schema": "SoilRecord",
+      "description": "Soil health history"
+    },
+    "/pests/{pestId}": {
+      "schema": "PestDetection",
+      "description": "Pest scans"
+    },
+    "/posts/{postId}": {
+      "schema": "ForumPost",
+      "description": "Forum discussions"
+    }
+  }
+}

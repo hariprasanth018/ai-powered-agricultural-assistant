@@ -1,0 +1,12 @@
+{
+  "name": "Agri AI",
+  "description": "An AI-powered agricultural advisory platform for small and marginal farmers, featuring crop recommendations, soil health analysis, pest detection, and market price tracking in regional languages.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
