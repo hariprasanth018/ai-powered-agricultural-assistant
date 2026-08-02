@@ -12,8 +12,7 @@ import {
   PhoneCall, 
   Sparkles,
   HelpCircle,
-  FileText,
-  DollarSign
+  FileText
 } from 'lucide-react';
 
 interface Scheme {
@@ -149,7 +148,6 @@ export const GovSchemes = () => {
   const baseRate = 7; // KCC standard interest rate is 7%
   const subvention = promptRepayment ? 3 : 0; // 3% prompt repayment subvention
   const effectiveRate = baseRate - subvention; // 4% effective
-  const monthlyRate = effectiveRate / 12 / 100;
   const totalInterest = Math.round((loanAmount * effectiveRate * (loanTenure / 12)) / 100);
   const monthlyEmi = Math.round((loanAmount + totalInterest) / loanTenure);
 
@@ -165,7 +163,9 @@ export const GovSchemes = () => {
         <motion.button
           whileHover={{ scale: 1.03 }}
           whileTap={{ scale: 0.97 }}
-          onClick={() => setShowSubsidyCalc(true)}
+          onClick={() => {
+            setShowSubsidyCalc(true);
+          }}
           className="p-5 bg-gradient-to-br from-emerald-600 to-teal-700 rounded-3xl text-white shadow-lg text-left space-y-3 relative overflow-hidden group cursor-pointer"
         >
           <div className="w-10 h-10 bg-white/20 rounded-2xl flex items-center justify-center">
@@ -181,7 +181,9 @@ export const GovSchemes = () => {
         <motion.button
           whileHover={{ scale: 1.03 }}
           whileTap={{ scale: 0.97 }}
-          onClick={() => setShowLoanCalc(true)}
+          onClick={() => {
+            setShowLoanCalc(true);
+          }}
           className="p-5 bg-gradient-to-br from-indigo-600 to-blue-700 rounded-3xl text-white shadow-lg text-left space-y-3 relative overflow-hidden group cursor-pointer"
         >
           <div className="w-10 h-10 bg-white/20 rounded-2xl flex items-center justify-center">
@@ -446,7 +448,7 @@ export const GovSchemes = () => {
 
               <button
                 onClick={() => setShowSubsidyCalc(false)}
-                className="w-full bg-emerald-600 text-white py-3 rounded-xl font-bold text-xs"
+                className="w-full bg-emerald-600 text-white py-3 rounded-xl font-bold text-xs cursor-pointer"
               >
                 Close Calculator
               </button>
@@ -554,7 +556,7 @@ export const GovSchemes = () => {
 
               <button
                 onClick={() => setShowLoanCalc(false)}
-                className="w-full bg-indigo-600 text-white py-3 rounded-xl font-bold text-xs"
+                className="w-full bg-indigo-600 text-white py-3 rounded-xl font-bold text-xs cursor-pointer"
               >
                 Done
               </button>
@@ -630,7 +632,7 @@ export const GovSchemes = () => {
 
               <button
                 onClick={() => setShowHelpModal(false)}
-                className="w-full bg-gray-900 text-white py-3 rounded-xl font-bold text-xs"
+                className="w-full bg-gray-900 text-white py-3 rounded-xl font-bold text-xs cursor-pointer"
               >
                 Close
               </button>
