@@ -1,6 +1,18 @@
 # 🌾 AI-Powered Agricultural Assistant
 
+<div align="center">
+
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Visit%20App-emerald?style=for-the-badge&color=16a34a)](https://ai-powered-agricultural-assistant-production.up.railway.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/hariprasanth018/ai-powered-agricultural-assistant)
+[![Railway](https://img.shields.io/badge/Deployed%20on-Railway-blueviolet?style=for-the-badge&logo=railway)](https://railway.app)
+
+**🌐 Live App → [https://ai-powered-agricultural-assistant-production.up.railway.app/](https://ai-powered-agricultural-assistant-production.up.railway.app/)**
+
 An intelligent farming companion powered by **Gemini AI**, built with **React**, **Vite**, **TypeScript**, **Express.js**, and **Firebase**.
+
+</div>
+
+---
 
 ## ✨ Features
 
