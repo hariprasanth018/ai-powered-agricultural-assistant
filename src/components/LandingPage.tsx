@@ -10,12 +10,6 @@ export const LandingPage = ({ onStart }: { onStart: () => void }) => {
           <div className="w-10 h-10 bg-emerald-100 rounded-xl flex items-center justify-center text-xl">🌱</div>
           <span className="text-xl font-bold text-gray-900 tracking-tight uppercase">Agri AI</span>
         </div>
-        <button 
-          onClick={onStart}
-          className="bg-emerald-600 text-white px-6 py-2.5 rounded-full font-bold text-sm shadow-lg shadow-emerald-100 hover:bg-emerald-700 transition-colors"
-        >
-          Open App
-        </button>
       </nav>
 
       <main className="max-w-7xl mx-auto px-6 pt-12 pb-24">
