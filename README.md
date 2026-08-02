@@ -1,20 +1,60 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🌾 AI-Powered Agricultural Assistant
 
-# Run and deploy your AI Studio app
+An intelligent farming companion powered by **Gemini AI**, built with **React**, **Vite**, **TypeScript**, **Express.js**, and **Firebase**.
 
-This contains everything you need to run your app locally.
+## ✨ Features
 
-View your app in AI Studio: https://ai.studio/apps/ca346e5d-4e7e-438c-8697-6b35d31dc93d
+- 🌱 **Smart Crop Advisor** — AI-powered crop recommendations based on soil, climate & region
+- 🧪 **Soil Health Analysis** — NPK analysis with fertilizer recommendations
+- 🐛 **Pest & Disease Detection** — Upload leaf images for AI vision diagnosis
+- 📅 **Crop Planner & Scheduler** — Day-by-day cultivation timeline
+- 📊 **Market Tracker** — Live crop price monitoring
+- 🏛️ **Government Schemes** — Latest agricultural schemes & subsidies
+- 🎙️ **Multilingual Voice Assistant** — Ask questions in your regional language
 
-## Run Locally
+## 🚀 Tech Stack
 
-**Prerequisites:**  Node.js
+| Layer | Technology |
+|-------|-----------|
+| Frontend | React 19, Vite, TypeScript, TailwindCSS |
+| Backend | Express.js, Node.js |
+| AI | Google Gemini AI (@google/genai) |
+| Database | Firebase |
+| Animations | Framer Motion |
+| Charts | Recharts |
 
+## 🏃 Run Locally
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+**Prerequisites:** Node.js 18+
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/hariprasanth018/ai-powered-agricultural-assistant.git
+   cd ai-powered-agricultural-assistant
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Set up environment variables — copy `.env.example` to `.env`:
+   ```bash
+   cp .env.example .env
+   ```
+   Then add your `GEMINI_API_KEY` in `.env`
+
+4. Run the development server:
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000)
+
+## 🌐 Deployment (Railway.app)
+
+This project is deployed on **Railway.app** which hosts both the React frontend and Express.js backend together.
+
+Build command: `npm run build`  
+Start command: `npm run start`
+
+Set the `GEMINI_API_KEY` environment variable in Railway's dashboard.
